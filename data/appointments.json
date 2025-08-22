@@ -5,7 +5,7 @@
     "doctorId": "d003",
     "date": "2025-07-29T11:37",
     "reason": "Висип на шкірі",
-    "status": "scheduled"
+    "status": "active"
   },
   {
     "id": "a003",
@@ -144,27 +144,11 @@
     "status": "scheduled"
   },
   {
-    "id": "a020",
-    "patientId": "p020",
-    "doctorId": "d003",
-    "date": "2025-08-09T12:00:00Z",
-    "reason": "Свербіж",
-    "status": "scheduled"
-  },
-  {
-    "id": "54013a0d-9eb6-48d0-9e9c-32cb8594647a",
-    "patientId": "p003",
-    "doctorId": "d003",
-    "date": "2025-07-02T11:24",
-    "reason": "ijcmawdawdawdwda",
-    "status": "active"
-  },
-  {
-    "id": "",
-    "patientId": "p001",
+    "id": "0a1b6f72-1af2-46da-b71c-3a8ac62fb4e2",
+    "patientId": "p002",
     "doctorId": "d001",
-    "date": "2025-08-15T09:30",
-    "reason": "фЦВфцвцввц",
+    "date": "2025-08-22T11:26",
+    "reason": "туцц",
     "status": "active"
   }
 ]
